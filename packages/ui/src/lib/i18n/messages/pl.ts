@@ -2859,6 +2859,7 @@ export const dict: Record<I18nKey, string> = {
   'gitView.history.renderDiffAnyway': 'Render anyway',
   'gitView.history.title': 'History',
   'gitView.history.refresh': 'Odśwież',
+  'gitView.list.title': 'Lista',
   'gitView.graph.title': 'Graf',
   'gitView.integrate.checking': 'Sprawdzanie…',
   'gitView.integrate.cherryPickAbortedToast': 'Cherry-pick został przerwany',

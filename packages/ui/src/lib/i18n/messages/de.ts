@@ -1190,6 +1190,7 @@ export const dict = {
   'gitView.history.renamedNoDiff': 'Umbenannte Datei — Diff nicht unterstützt',
   'gitView.history.renderDiffAnyway': 'Dennoch rendern',
   'gitView.history.title': 'Verlauf',
+  'gitView.list.title': 'Liste',
   'gitView.graph.title': 'Graph',
   'gitView.integrate.checking': 'Überprüfe…',
   'gitView.integrate.cherryPickAbortedToast': 'Cherry-pick abgebrochen',
