@@ -37,6 +37,7 @@ export type SessionGroup = {
   draftTarget?: 'chat' | 'project';
   emptyMessage?: string;
   sessions: SessionNode[];
+  listedSessions?: SessionNode[];
 };
 
 export type WorktreePin = { directory: string; list: string };
